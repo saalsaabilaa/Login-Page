@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="w-screen h-screen overflow-hidden">
+
+  <!-- BACKGROUND -->
+  <div class="w-full h-full bg-gradient-to-r from-pink-200 via-yellow-100 to-cyan-200 flex items-center justify-center">
+
+    <!-- MAIN CONTAINER -->
+    <div class="w-[90%] h-[85%] flex items-center justify-between">
+
+      <!-- LEFT : LOGIN CARD -->
+      <div class="bg-white/80 backdrop-blur-md rounded-2xl p-10 w-[420px] shadow-lg">
+        <h2 class="text-2xl font-bold mb-6">Login Now!</h2>
+
+        <!-- social -->
+        <div class="flex gap-4 mb-6">
+          <button class="flex items-center justify-center gap-2 w-1/2 py-2 rounded-md bg-pink-200 text-sm font-semibold">
+            <img src="images/google.png" class="w-4 h-4" />
+            Login with Google
+          </button>
+          <button class="flex items-center justify-center gap-2 w-1/2 py-2 rounded-md bg-pink-200 text-sm font-semibold">
+            <img src="images/apple-logo.png" class="w-4 h-4" />
+            Login with Apple
+          </button>
+        </div>
+
+        <!-- divider -->
+        <div class="flex items-center gap-3 text-gray-400 text-sm mb-5">
+          <div class="flex-1 h-px bg-gray-300"></div>
+          Or Login With Email
+          <div class="flex-1 h-px bg-gray-300"></div>
+        </div>
+
+        <!-- email -->
+        <label class="text-sm font-semibold">Email</label>
+        <input
+          type="email"
+          placeholder="Enter your Email ID"
+          class="w-full mt-1 mb-4 px-4 py-2 rounded-md bg-pink-100 outline-none"
+        />
+
+        <!-- password -->
+        <label class="text-sm font-semibold">Password</label>
+        <div class="relative">
+          <input
+            type="password"
+            placeholder="Enter your Password"
+            class="w-full mt-1 px-4 py-2 rounded-md bg-pink-100 outline-none"
+          />
+          <img
+            src="images/hidden.png"
+            class="w-5 h-5 absolute right-4 top-1/2 -translate-y-1/2"
+          />
+        </div>
+
+        <!-- remember -->
+        <div class="flex justify-between items-center text-sm mt-3">
+          <label class="flex items-center gap-2">
+            <input type="checkbox" />
+            Remember me
+          </label>
+          <a href="#" class="text-gray-500">Forgot Password?</a>
+        </div>
+
+        <!-- login -->
+        <button class="w-full mt-6 py-2 rounded-md bg-pink-400 text-white font-semibold">
+          Login
+        </button>
+
+        <p class="text-sm text-center mt-4">
+          Not registered yet?
+          <a href="#" class="text-pink-500 underline">Create an account</a>
+        </p>
+      </div>
+
+      <!-- RIGHT : TEXT + PENGUIN -->
+      <!-- RIGHT CONTENT -->
+      <div class="text-gray-700">
+
+        <!-- WRAPPER UTAMA (SEMUA DIGESER BARENG) -->
+        <div class="relative flex items-start gap-6 -ml-20 -mt-10">
+
+          <!-- TEKS -->
+          <div class="max-w-[260px]">
+            <p class="text-sm tracking-widest text-pink-400 mb-2 mt-1">
+             WELCOME BACK
+            </p>
+
+            <h1 class="text-4xl font-bold leading-tight mb-3">
+              Continue your <br /> Journey
+            </h1>
+
+            <p class="text-sm">
+              Log in to access your account and explore what’s waiting for you.
+            </p>
+
+            <div class="w-24 h-[1px] bg-gray-400 mt-3"></div>
+          </div>
+
+          <!-- PENGUIN -->
+          <img
+            src="images/diy_laptop_sticker___Cute_Chibi_Penguin_Sticker-removebg-preview.png"
+            class="w-24 h-auto flex-shrink-0 mt-8"
+          />
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
